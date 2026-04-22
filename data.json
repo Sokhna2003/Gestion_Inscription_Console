@@ -1,0 +1,71 @@
+{
+    "etudiant": [
+        {
+            "id": 1,
+            "nom": "Sarr",
+            "prenom": "Moussa",
+            "adresse": "Dakar Plateau",
+            "email": "moussasarr@email.com",
+            "telephone": "771234567"
+        },
+        {
+            "id": 2,
+            "nom": "Diop",
+            "prenom": "Aminata",
+            "adresse": "Saint-Louis, Sor",
+            "email": "aminatadiop@email.com",
+            "telephone": "782345678"
+        },
+        {
+            "id": 3,
+            "nom": "Fall",
+            "prenom": "Ibrahima",
+            "adresse": "Thies, Randoulene",
+            "email": "ibrahimafall@email.com",
+            "telephone": "703456789"
+        }
+    ],
+    "formation": [
+        {
+            "id": 1,
+            "titre": "Developpement Web",
+            "description": "Apprentissage de HTML, CSS, PHP et MySQL"
+        },
+        {
+            "id": 2,
+            "titre": "Analyse de Donnees",
+            "description": "Maitrise de Python, SQL et de la visualisation de donnees"
+        },
+        {
+            "id": 3,
+            "titre": "Cybersecurite",
+            "description": "Protection des systemes et reseaux informatiques"
+        }
+    ],
+    "inscription": [
+        {
+            "id_inscription": 1,
+            "date_inscription": "2023-10-01",
+            "niveau": "Licence 1",
+            "statut": "En attente",
+            "id_etu": 1,
+            "id_formation": 1
+        },
+        {
+            "id_inscription": 2,
+            "date_inscription": "2023-10-02",
+            "niveau": "Master 1",
+            "statut": "En attente",
+            "id_etu": 2,
+            "id_formation": 2
+        },
+        {
+            "id_inscription": 3,
+            "date_inscription": "2023-10-03",
+            "niveau": "Licence 3",
+            "statut": "En attente",
+            "id_etu": 3,
+            "id_formation": 1
+        }
+    ]
+}
